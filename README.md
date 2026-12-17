@@ -199,6 +199,8 @@ Maintained by [iOS Dev Tools](https://iosdev.tools/). We also send a [weekly too
 
 * [ImpressKit](https://impresskit.net/) - Hosted Press Kit - Create a press kit in minutes that looks great on all devices. Includes guides and optimized for mobile.
 
+* [iOS Marketing Capture](https://github.com/ParthJadhav/ios-marketing-capture) - This coding agent skill adds a debug-only screenshot workflow to SwiftUI apps. It seeds sample data and relaunches one simulator build for each locale to capture screens and individual views.
+
 * [Jack](http://apps.chbeer.de/jack) - Jack is a Mac app that makes managing your apps in iTunes Connect easier. It uses the Transporter command line tool to communicate with iTunes Connect, so it is more reliable than using iTunes Connect itself.
 
 * [Kitemetrics](https://kitemetrics.com/) - Kitemetrics is a tool that optimises Apple Search Ads bids to increase revenue from keywords that lead to actual in-app purchases. It also has Apple Search Ads integration so you can view reports and modify bids directly from Kitemetrics without having to switch platforms.
