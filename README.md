@@ -165,6 +165,8 @@ Maintained by [iOS Dev Tools](https://iosdev.tools/). We also send a [weekly too
 
 * [App Store Screenshot](https://www.appstorescreenshot.com/) - App Store Screenshot is a simple online tool that lets you generate professional looking screenshots for your app. You can pick a background colour, choose from ten different device images, and add text with custom font and styling before previewing and downloading ready to be upload to the App Store.
 
+* [App Store Screenshots](https://github.com/ParthJadhav/app-store-screenshots) - This skill creates a local Next.js editor for App Store and Google Play artwork. Arrange device frames and captions across adjacent screenshots, then export individual PNGs for each device and language.
+
 * [AppToolkit](https://apptoolkit.io/) - AppToolkit is a collection of tools designed to make life easier for app developers and designers. The tools include a screenshot builder, website builder, review monitor, and analytics tool, as well as cloud configurator.
 
 * [AppTweak](https://www.apptweak.com/) - AppTweak is a tool that helps you fuel growth for your apps and games by providing actionable insights in a simple interface. ASO Intelligence, Ad Intelligence, App Intelligence, and Market Intelligence help you get your app at the top of app store search results, identify new growth opportunities, and improve your app
